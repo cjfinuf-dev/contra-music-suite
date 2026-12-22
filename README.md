@@ -9,11 +9,11 @@ trial, nothing locks.
   from the SBAF Headphone Database (CC BY 4.0), Find my sound (twelve rounds of A or B by ear), Check the EQ, presets that
   switch by app, and a mic level meter.
 - **Chords:** guitar chords worked out as songs play, kept as charts you can sort and filter.
-- **Stems and Multitrack:** open an audio file and edit it, or record and mix a project.
+- **Multitrack:** open an audio file and edit it, or record and mix a project.
 - **Headphone models:** 3D models and specs for the headphones it knows.
 
-Coming soon, and marked so in the app: splitting a song into vocals, drums, bass and the rest, and a Contra Music Suite
-account for your presets on every PC.
+Coming soon: splitting a song into vocals, drums, bass and the rest, and a Contra Music Suite account for your presets on
+every PC.
 
 ## The equalizer underneath
 
