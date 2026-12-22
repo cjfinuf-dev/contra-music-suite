@@ -8,8 +8,13 @@ trial, nothing locks.
 - **EQ Studio:** an equalizer for your headphones with a live view of the music. Corrections for about 100 headphones
   from the SBAF Headphone Database (CC BY 4.0), Find my sound (twelve rounds of A or B by ear), Check the EQ, presets that
   switch by app, and a mic level meter.
+- **Player:** plays the songs in your own folders with the EQ inside it, nothing to set up, and shows the whole song's
+  chords by bar. Loop a part, slow it down, change the key.
 - **Chords:** guitar chords worked out as songs play, kept as charts you can sort and filter.
 - **Multitrack:** open an audio file and edit it, or record and mix a project.
+- **Hear another headphone:** shape yours toward a pair you don't have, and switch between them.
+- **The live chart anywhere:** an overlay for OBS, a pop-out window, or your desktop's wallpaper.
+- **To share:** a preset as a link, and your month of music as one picture.
 - **Headphone models:** 3D models and specs for the headphones it knows.
 
 Coming soon: splitting a song into vocals, drums, bass and the rest, and a Contra Music Suite account for your presets on
