@@ -12,14 +12,13 @@ trial, nothing locks.
 - **Player:** plays the songs in your own folders with the EQ inside it, nothing to set up, and shows the whole song's
   chords by bar. Loop a part, slow it down, change the key.
 - **Chords:** guitar chords worked out as songs play, kept as charts you can sort and filter.
+- **Stems:** split a song you have as a file into vocals, drums, bass and the rest, on your own PC. Mix the parts, or mute
+  one in the Player and play it yourself. About a minute a song with a graphics card, a few minutes without.
 - **Multitrack:** open an audio file and edit it, or record and mix a project.
 - **Hear another headphone:** shape yours toward a pair you don't have, and switch between them.
 - **The live chart anywhere:** an overlay for OBS, a pop-out window, or your desktop's wallpaper.
 - **To share:** a preset as a link, and your month of music as one picture.
 - **Headphone models:** 3D models and specs for the headphones it knows.
-
-Coming soon: splitting a song into vocals, drums, bass and the rest, and a Plainsong account for your presets on
-every PC.
 
 ## The equalizer underneath
 
