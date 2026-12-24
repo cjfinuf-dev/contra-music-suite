@@ -25,7 +25,7 @@ Something wrong, or something you'd like? Settings, Feedback, in the app.
   chords by bar. Loop a part, slow it down, change the key.
 - **Chords:** guitar chords worked out as songs play, kept as charts you can sort and filter.
 - **Stems:** split a song you have as a file into vocals, drums, bass and the rest, on your own PC. Mix the parts, or mute
-  one in the Player and play it yourself. About a minute a song with a graphics card, a few minutes without.
+  one in the Player and play it yourself. A minute or two a song with a graphics card, several without.
 - **Multitrack:** open an audio file and edit it, or record and mix a project.
 - **Hear another headphone:** shape yours toward a pair you don't have, and switch between them.
 - **The live chart anywhere:** an overlay for OBS, a pop-out window, or your desktop's wallpaper.
