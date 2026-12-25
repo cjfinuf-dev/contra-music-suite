@@ -21,6 +21,8 @@ Something wrong, or something you'd like? Settings, Feedback, in the app.
 - **EQ Studio:** an equalizer for your headphones with a live view of the music. Corrections for about 100 headphones
   from the SBAF Headphone Database (CC BY 4.0), Find my sound (twelve rounds of A or B by ear), Check the EQ, presets that
   switch by app, and a mic level meter.
+- **The song playing:** its cover, its lyrics in time (from LRCLIB), its chords and its music video, from whichever player you use.
+  No covers with Spotify? In its Settings, Display, turn on "Show desktop overlay when using media keys".
 - **Player:** plays the songs in your own folders with the EQ inside it, nothing to set up, and shows the whole song's
   chords by bar. Loop a part, slow it down, change the key.
 - **Chords:** guitar chords worked out as songs play, kept as charts you can sort and filter.
@@ -35,7 +37,7 @@ Something wrong, or something you'd like? Settings, Feedback, in the app.
 ## The equalizer
 
 The Player has its EQ inside it. For everything else you hear, Plainsong adds its own equalizer to the output you choose. Windows
-asks permission once, sound stops for a second, and a faint test sound plays: the equalizer stays only if that test comes back
+asks permission once (if you don't see its window, press the flashing shield on the taskbar), sound stops for a second, and a faint test sound plays: the equalizer stays only if that test comes back
 right, and otherwise the output goes back to what it had, by itself. If you already use Equalizer APO on that output, Plainsong
 works through it instead.
 
